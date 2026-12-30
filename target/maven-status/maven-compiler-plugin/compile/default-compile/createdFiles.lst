@@ -1,0 +1,12 @@
+com/Journalsystem/Journalsystem/Entity/Patient.class
+com/Journalsystem/Journalsystem/JournalsystemApplication.class
+com/Journalsystem/Journalsystem/DTO/RegPatient.class
+com/Journalsystem/Journalsystem/Entity/Observation.class
+com/Journalsystem/Journalsystem/Repository/PatientRepo.class
+com/Journalsystem/Journalsystem/Conf/CorsConfig$1.class
+com/Journalsystem/Journalsystem/Controller/JournalController.class
+com/Journalsystem/Journalsystem/Repository/ConditionRepo.class
+com/Journalsystem/Journalsystem/Service/JournalService.class
+com/Journalsystem/Journalsystem/Repository/ObservationRepo.class
+com/Journalsystem/Journalsystem/Conf/CorsConfig.class
+com/Journalsystem/Journalsystem/Entity/Condition.class

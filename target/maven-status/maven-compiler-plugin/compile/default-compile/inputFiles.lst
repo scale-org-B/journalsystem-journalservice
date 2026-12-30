@@ -1,0 +1,11 @@
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Conf/CorsConfig.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Controller/JournalController.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/DTO/RegPatient.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Entity/Condition.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Entity/Observation.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Entity/Patient.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/JournalsystemApplication.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Repository/ConditionRepo.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Repository/ObservationRepo.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Repository/PatientRepo.java
+/Users/milan/FullstackProjekt/Journalsystem/journalsystem-journalservice/src/main/java/com/Journalsystem/Journalsystem/Service/JournalService.java
